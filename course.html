@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Course</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- -------------------------Header---------------------------------- -->
+    <section class="sub-header">
+      <nav>
+        <a href="index.html"><img src="images/logo.png" alt="logo" /></a>
+        <div class="navLink" id="navLinks">
+          <!-- adding  closing icon before ul -->
+          <i class="bi bi-x-square-fill" onclick="hideMenu()"></i>
+
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSES</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <i class="bi bi-list" onclick="showMenu()"></i>
+      </nav>
+      <h1>Our Courses</h1>
+    </section>
+    <!-- -------------------------Course---------------------------------->
+    <!-- -------------------------Course---------------------------------->
+    <section class="course">
+      <h1>Courses We offer</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam,
+        repellat.
+      </p>
+      <div class="row">
+        <div class="course-col">
+          <h3>Intermediate</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugiat
+            omnis consectetur nesciunt placeat officiis consequuntur ipsam, enim
+            sequi dolor cum error voluptate voluptatem amet magnam.
+          </p>
+        </div>
+        <div class="course-col">
+          <h3>Degree</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugiat
+            omnis consectetur nesciunt placeat officiis consequuntur ipsam, enim
+            sequi dolor cum error voluptate voluptatem amet magnam.
+          </p>
+        </div>
+        <div class="course-col">
+          <h3>Post Graduation</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugiat
+            omnis consectetur nesciunt placeat officiis consequuntur ipsam, enim
+            sequi dolor cum error voluptate voluptatem amet magnam.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- -------------------------Facilities---------------------------------->
+    <section class="facilities">
+      <h1>Our Facilities</h1>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque, tenetur
+        reprehenderit reiciendis fugit minima impedit.
+      </p>
+      <div class="row">
+        <div class="facilities-col">
+          <img src="images/library.png" alt="" />
+          <h3>World Class library</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit eos
+            enim explicabo voluptates vero molestiae.
+          </p>
+        </div>
+        <div class="facilities-col">
+          <img src="images/basketball.png" alt="" />
+          <h3>Largest Playground</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit eos
+            enim explicabo voluptates vero molestiae.
+          </p>
+        </div>
+        <div class="facilities-col">
+          <img src="images/cafeteria.png" alt="" />
+          <h3>Tasty and Healthy Food</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit eos
+            enim explicabo voluptates vero molestiae.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------Footer----------------------- -->
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut sint optio
+        harum iure! Nulla mollitia voluptatem obcaecati cumque. <br />
+        Voluptate architecto voluptates, quis minima illo consequuntur nulla
+        ratione repellat sit aut temporibus corrupti hic nemo quia!
+      </p>
+      <div class="icons">
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-twitter"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+      <p>Made with <i class="bi bi-heart"> </i>By Steeve Pierre</p>
+    </section>
+    <script>
+      var navLinks = document.getElementById("navLinks");
+      // this javascript toggle menu on and off
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
